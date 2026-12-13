@@ -35,7 +35,7 @@ A keyboard-first application launcher for Linux desktops, built with Python, GTK
 - Power management shortcuts
 - Configurable themes and settings
 
-### Arvind! | AI Product Label Scanner
+### ProLableScanner | AI Product Label Scanner
 An AI-powered application designed to extract product information from labels using computer vision.
 
 **Technologies:** React, FastAPI, Gemini Vision API, Supabase.
